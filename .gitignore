@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+bin/
+/build/
+unilibs-*/build/
+unilibs-*/unilibs-*/build/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.kotlin/
